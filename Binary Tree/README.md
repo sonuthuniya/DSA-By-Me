@@ -1,0 +1,1 @@
+# In Data Structures and Algorithms (DSA), a Tree is a hierarchical, non-linear data structure consisting of nodes connected by edges.
