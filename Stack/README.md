@@ -15,7 +15,6 @@ A **Stack** is a linear data structure that follows the **LIFO (Last In, First O
 - [Dynamic Stack (Linked List Implementation)](#-dynamic-stack-linked-list-implementation)
 - [Time Complexity](#️-time-complexity)
 - [Array vs Linked List Stack](#-array-vs-linked-list-stack)
-- [Interview Questions](#-common-interview-questions)
 - [Key Takeaways](#-key-takeaways)
 
 ---
